@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+ENV/
+
+# Node.js
+node_modules/
+
+# Build outputs
+.next/
+out/
+build/
+dist/
+coverage/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Temporary and operating system files
+*.log
+*.tmp
+*.swp
+*.db
+*.sqlite
+*.sqlite3
+.DS_Store
+Thumbs.db

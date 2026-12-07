@@ -1,0 +1,21 @@
+[project]
+name = "beautymanager"
+version = "0.1.0"
+description = "Backend do sistema BeautyManager"
+requires-python = ">=3.11"
+dependencies = [
+    "Flask>=3.1,<4",
+    "Flask-JWT-Extended>=4.7,<5",
+    "Flask-Migrate>=4.1,<5",
+    "Flask-SQLAlchemy>=3.1,<4",
+    "flask-cors>=5,<6",
+    "flask-smorest>=0.46,<1",
+    "psycopg[binary]>=3.2,<4",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/beautymanager"]
