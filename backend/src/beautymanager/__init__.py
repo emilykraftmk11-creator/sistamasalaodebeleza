@@ -1,14 +1,24 @@
 import os
+from pathlib import Path
 
 from flask import Flask
 from flask_cors import CORS
-from flask_smorest import Blueprint
 
 from beautymanager.extensions import api, db, jwt, migrate
 from beautymanager import models
 from beautymanager.routes.appointments import blp as appointments_blp
 from beautymanager.routes.auth import blp as auth_blp
 from beautymanager.routes.catalog import blp as catalog_blp
+
+PROJECT_ROOT = Path(__file__).resolve().parents[3]
+ENV_LOCAL = PROJECT_ROOT / ".env.local"
+
+if ENV_LOCAL.is_file():
+    for line in ENV_LOCAL.read_text(encoding="utf-8").splitlines():
+        line = line.strip()
+        if line and not line.startswith("#") and "=" in line:
+            key, value = line.split("=", 1)
+            os.environ.setdefault(key.strip(), value.strip().strip('"').strip("'"))
 
 
 def create_app(test_config: dict | None = None) -> Flask:

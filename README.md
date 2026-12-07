@@ -75,6 +75,33 @@ npm run lint
 npm run build
 ```
 
+## Dados de demonstração
+
+O banco Neon foi preenchido com dados coerentes para apresentação:
+
+- 6 clientes
+- 7 profissionais ativos
+- 6 especialidades
+- 6 categorias
+- 10 serviços
+- 5 agendamentos confirmados
+- 3 atendimentos concluídos
+- Histórico de atendimentos disponível
+
+## Screenshots locais
+
+As imagens da execução local ficam disponíveis em [`docs/screenshots`](./docs/screenshots).
+
+- [`01-visao-geral.png`](./docs/screenshots/01-visao-geral.png): painel principal.
+- [`02-funcionarios.png`](./docs/screenshots/02-funcionarios.png): equipe cadastrada.
+- [`03-clientes.png`](./docs/screenshots/03-clientes.png): clientes cadastrados.
+- [`04-agendamentos.png`](./docs/screenshots/04-agendamentos.png): agenda de serviços.
+- [`05-atendimentos.png`](./docs/screenshots/05-atendimentos.png): atendimentos em andamento ou concluídos.
+- [`06-historico.png`](./docs/screenshots/06-historico.png): histórico de atendimentos.
+- [`07-especialidades.png`](./docs/screenshots/07-especialidades.png): especialidades profissionais.
+- [`08-categorias.png`](./docs/screenshots/08-categorias.png): categorias do catálogo.
+- [`09-servicos.png`](./docs/screenshots/09-servicos.png): serviços, duração e preço.
+
 ## Equipe
 
 | Integrante | Responsabilidade |
