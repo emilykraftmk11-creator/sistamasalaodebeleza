@@ -109,3 +109,15 @@ As imagens da execução local ficam disponíveis em [`docs/screenshots`](./docs
 | Emily Miranda Kraft | Criação e configuração do banco de dados PostgreSQL; cadastro dos dados do sistema, incluindo profissionais, serviços e demais registros. |
 | Leda Victoria Domingues Bueno | Desenvolvimento do código juntamente com Yasmim Aparecida Oliveira Schiligoski e publicação do código-fonte no GitHub. |
 | Yasmim Aparecida Oliveira Schiligoski | Desenvolvimento do código juntamente com Leda Victoria Domingues Bueno e implantação do frontend na Vercel. |
+
+## Hospedagem
+
+- Sistema hospedado na Vercel: https://sistamasalaodebeleza-awn3-kb9l7ul6a-emily-bfdf.vercel.app
+- Repositório: https://github.com/emilykraftmk11-creator/sistamasalaodebeleza
+
+## Demonstração
+
+Conta fictícia criada para apresentação:
+
+- E-mail: `emily@beautymanager.demo`
+- Senha: consulte o responsável pela entrega antes de compartilhar a demonstração.
