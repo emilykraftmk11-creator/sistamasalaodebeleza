@@ -1,5 +1,8 @@
 const API_BASE =
-  process.env.NEXT_PUBLIC_API_URL ?? "http://localhost:5000/api/v1";
+  process.env.NEXT_PUBLIC_API_URL ??
+  (process.env.NODE_ENV === "production"
+    ? "/api/v1"
+    : "http://localhost:5000/api/v1");
 
 export class ApiError extends Error {
   status: number;
